@@ -1,0 +1,18 @@
+{
+  "name": "nubo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Nubo - secure cloud file storage and sync platform",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "test": "turbo test",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "turbo": "latest",
+    "prettier": "latest"
+  },
+  "packageManager": "pnpm@latest"
+}
